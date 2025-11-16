@@ -1,0 +1,136 @@
+/*** Animation ***/
+.animation1 {
+    animation: a-seven 10s infinite linear;
+}
+@keyframes a-seven {
+    0% {
+     transform:scale(1)
+    }
+    50% {
+     transform:scale(1.1)
+    }
+    100% {
+     transform:scale(1)
+    }
+}
+.animation2 {
+    animation: a-one 5s infinite linear;
+}
+@keyframes a-one {
+    0% {
+     transform:translate(0,0)
+    }
+    50% {
+     transform:translate(-20px,-20px)
+    }
+    100% {
+     transform:translate(0,0)
+    }
+}
+.animation3 {
+    animation: a-three 5s infinite linear;
+}
+@keyframes a-three {
+    0% {
+     transform:translate(0,0)
+    }
+    50% {
+     transform:translate(0,35px)
+    }
+    100% {
+     transform:translate(0,0)
+    }
+}
+.appointment-shape {
+    -webkit-animation:a-six 5s infinite linear;
+    animation:a-six 5s infinite linear
+}
+@-webkit-keyframes a-six {
+    0% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+    50% {
+     -webkit-transform:translate(0,40px);
+     transform:translate(0,40px)
+    }
+    100% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+} 
+@keyframes a-six {
+    0% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+    50% {
+     -webkit-transform:translate(0,40px);
+     transform:translate(0,40px)
+    }
+    100% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+}
+
+@-webkit-keyframes a-two {
+    0% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+    50% {
+     -webkit-transform:translate(20px,20px);
+     transform:translate(20px,20px)
+    }
+    100% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+}
+@keyframes a-two {
+    0% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+    50% {
+     -webkit-transform:translate(20px,20px);
+     transform:translate(20px,20px)
+    }
+    100% {
+     -webkit-transform:translate(0,0);
+     transform:translate(0,0)
+    }
+}
+.animation-seven {
+    -webkit-animation:a-seven 10s infinite linear;
+    animation:a-seven 10s infinite linear
+}
+@-webkit-keyframes a-seven {
+    0% {
+     -webkit-transform:scale(1);
+     transform:scale(1)
+    }
+    50% {
+     -webkit-transform:scale(1.1);
+     transform:scale(1.1)
+    }
+    100% {
+     -webkit-transform:scale(1);
+     transform:scale(1)
+    }
+}
+@keyframes a-seven {
+    0% {
+     -webkit-transform:scale(1);
+     transform:scale(1)
+    }
+    50% {
+     -webkit-transform:scale(1.1);
+     transform:scale(1.1)
+    }
+    100% {
+     -webkit-transform:scale(1);
+     transform:scale(1)
+    }
+}

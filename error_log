@@ -1,0 +1,5 @@
+[28-Feb-2024 14:02:27 UTC] PHP Warning:  require(php://filter/string.rot13|convert.base64-decode|zlib.inflate/resource=phar:///home1/demoOnline Space/public_html/iDentX-ClientWebsite/service.php/uwm1ezmmvjzyegm0edzjhjy1mwn5uzn0ywzxkjz.mz): Failed to open stream: operation failed in /home1/demoOnline Space/public_html/iDentX-ClientWebsite/service.php on line 172
+[28-Feb-2024 14:02:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'php://filter/string.rot13|convert.base64-decode|zlib.inflate/resource=phar:///home1/demoOnline Space/public_html/iDentX-ClientWebsite/service.php/uwm1ezmmvjzyegm0edzjhjy1mwn5uzn0ywzxkjz.mz' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/demoOnline Space/public_html/iDentX-ClientWebsite/service.php:172
+Stack trace:
+#0 {main}
+  thrown in /home1/demoOnline Space/public_html/iDentX-ClientWebsite/service.php on line 172
